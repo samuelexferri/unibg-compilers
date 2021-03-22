@@ -10,7 +10,7 @@ Creation of a *simplified* compiler for C (lexicon, syntax, semantics) using ANT
 
 ![ANTLR](https://www.antlr.org/)
 
-![alt text](https://img.shields.io/badge/Language-Italian-infomrmational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-Italian-informational?style=for-the-badge)
 
 ## Authors
 
