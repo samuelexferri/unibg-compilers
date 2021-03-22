@@ -1,7 +1,7 @@
 # Formal Languages and Compilers
 
 <p align="center">
-<img src="https://github.com/samuelexferri/unibg-compilers/blob/master/images/compiler.png" width="200">
+<img src="https://github.com/samuelexferri/unibg-compilers/blob/main/images/compiler.png" width="200">
 </p>
 
 Formal Languages and Compilers project
